@@ -1,0 +1,22 @@
+# Run `mise self-update` to check for updates.
+min_version = "2026.12.3"
+
+[settings]
+minimum_release_age = "7d"
+
+[tasks.lint]
+description = "Check for lint and formatting problems"
+run = [
+  "editorconfig-checker",
+  "rumdl check .",
+  "tombi lint --error-on-warnings .",
+  "tombi format --check --diff .",
+  "zizmor --format=\"${ZIZMOR_FORMAT:-plain}\" .",
+]
+
+# Run `mise outdated --bump` to check for updates.
+[tools]
+editorconfig-checker = "4.0.2"
+rumdl = "0.3.11"
+tombi = "1.11.4"
+zizmor = "1.33.1"
