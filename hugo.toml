@@ -1,0 +1,4 @@
+baseURL = "https://cariad.engineering/"
+locale = "en-GB"
+title = "cariad.engineering"
+theme = "engineering"

@@ -4,6 +4,20 @@ min_version = "2026.12.3"
 [settings]
 minimum_release_age = "7d"
 
+[tasks.build]
+description = "Build and validate the blog"
+run = [
+  "hugo --minify --cleanDestinationDir",
+  "html-validate --config .config/htmlvalidate.json public",
+  '''
+if curl -s -o /dev/null http://localhost:1441/; then echo "Port 1441 is already in use" >&2; exit 1; fi
+python -m http.server --bind 127.0.0.1 --directory public 1441 2> /dev/null &
+trap 'kill $!' EXIT
+for _ in $(seq 50); do curl -sf -o /dev/null http://localhost:1441/sitemap.xml && break; sleep 0.1; done
+pa11y-ci --config .config/pa11yci.json --sitemap http://localhost:1441/sitemap.xml --sitemap-find https://cariad.engineering/ --sitemap-replace http://localhost:1441/
+''',
+]
+
 [tasks.lint]
 description = "Check for lint and formatting problems"
 run = [
@@ -14,9 +28,23 @@ run = [
   "zizmor --format=\"${ZIZMOR_FORMAT:-plain}\" .",
 ]
 
+[tasks.serve]
+description = "Serve the blog locally"
+run = "hugo serve"
+
 # Run `mise outdated --bump` to check for updates.
 [tools]
 editorconfig-checker = "4.0.2"
+hugo = "0.171.1"
+node = "24.22.2"
+"npm:html-validate" = "11.17.0"
+python = "3.15.1"
 rumdl = "0.3.11"
 tombi = "1.11.4"
 zizmor = "1.33.1"
+
+[tools."npm:pa11y-ci"]
+allow_builds = [
+  "puppeteer",     # Let Puppeteer download its pinned Chrome
+]
+version = "4.1.1"
