@@ -8,6 +8,34 @@ on:
 permissions: {}
 
 jobs:
+  build:
+    uses: $/.github/workflows/build.yml
+
+  dry-run:
+    needs:
+      - build
+
+    permissions:
+      pull-requests: write
+
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+
+    steps:
+      - name: Download the artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: public
+
+      - name: Dry run the publish
+        uses: cariad/watershipup-action@563df4b4feacc2f73977b787fefd4070a732ee9c # v0.2.0
+        with:
+          directory: public
+          dry-run: true
+          password: ${{ secrets.STORAGE_ZONE_READ_ONLY_PASSWORD }}
+          zone: ${{ vars.STORAGE_ZONE }}
+
   lint:
     env:
       MISE_LOCKED: 1

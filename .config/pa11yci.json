@@ -1,0 +1,9 @@
+{
+  "defaults": {
+    "includeNotices": true,
+    "includeWarnings": true,
+    "runners": [
+      "axe"
+    ]
+  }
+}
