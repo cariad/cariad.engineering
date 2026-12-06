@@ -9,6 +9,7 @@ jobs:
   build:
     env:
       MISE_LOCKED: 1
+      PUPPETEER_CACHE_DIR: /home/runner/.local/share/mise/puppeteer
 
     runs-on: ubuntu-26.04
     timeout-minutes: 10

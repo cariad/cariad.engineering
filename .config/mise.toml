@@ -1,10 +1,6 @@
 # Run `mise self-update` to check for updates.
 min_version = "2026.12.3"
 
-[env]
-# Keep Puppeteer's Chrome beside the tools so CI's `mise` cache restores both.
-PUPPETEER_CACHE_DIR = "{{ xdg_data_home }}/mise/puppeteer"
-
 [settings]
 minimum_release_age = "7d"
 
