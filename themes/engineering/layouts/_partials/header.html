@@ -1,2 +1,7 @@
-<h1>{{ site.Title }}</h1>
+{{ if .IsHome }}
+  <h1>{{ site.Title }}</h1>
+{{ else }}
+  <p>{{ site.Title }}</p>
+{{ end }}
+
 {{ partial "menu.html" (dict "menuID" "main" "page" .) }}

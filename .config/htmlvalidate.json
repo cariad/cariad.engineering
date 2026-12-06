@@ -1,6 +1,7 @@
 {
   "extends": [
-    "html-validate:recommended"
+    "html-validate:recommended",
+    "html-validate:document"
   ],
   "rules": {
     "attr-quotes": [
