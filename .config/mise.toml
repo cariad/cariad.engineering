@@ -40,7 +40,6 @@ editorconfig-checker = "4.0.2"
 hugo = "0.171.1"
 node = "24.22.2"
 "npm:html-validate" = "11.17.0"
-"pipx:hutch" = "0.5.0"
 python = "3.15.1"
 rumdl = "0.3.11"
 tombi = "1.11.4"
@@ -51,3 +50,7 @@ allow_builds = [
   "puppeteer",     # Let Puppeteer download its pinned Chrome
 ]
 version = "4.1.1"
+
+[tools."pipx:hutch"]
+uvx = false
+version = "0.5.0"

@@ -154,7 +154,9 @@ repository = "github.com/pa11y/pa11y-ci"
 version = "0.5.0"
 backend = "pipx:hutch"
 specifiers = ["0.5.0"]
-uv = { path = "mise/locks/pipx-hutch/0.5.0", digest = "sha256:0105419daa986b7cb528f9352d94d7a9c95b597def6667c4e1868a8ce2507666" }
+
+[tools."pipx:hutch".options]
+uvx = "false"
 
 [[tools.python]]
 version = "3.15.1"
