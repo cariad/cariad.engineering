@@ -6,7 +6,6 @@ minimum_release_age = "0s"
 
 [tasks.build]
 description = "Build and validate the blog"
-env = { _.file = ".env" }
 run = [
   "hugo --minify --cleanDestinationDir",
   "html-validate --config .config/htmlvalidate.json public",
