@@ -26,6 +26,11 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
       - name: Download the artifact
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
@@ -33,9 +38,10 @@ jobs:
           path: public
 
       - name: Publish the website
-        uses: cariad/watershipup-action@563df4b4feacc2f73977b787fefd4070a732ee9c # v0.2.0
+        uses: cariad/watershipup-action@81e7f8360d411fc620b1d2b5224b09d8c86dfdc7 # v0.3.0
         with:
           directory: public
+          hutch-check-caching: true
           password: ${{ secrets.STORAGE_ZONE_PASSWORD }}
           pull-request: merged
           zone: ${{ vars.STORAGE_ZONE }}

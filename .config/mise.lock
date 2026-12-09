@@ -150,6 +150,14 @@ allow_builds = '["puppeteer"]'
 [tools."npm:pa11y-ci".provenance]
 repository = "github.com/pa11y/pa11y-ci"
 
+[[tools."pipx:hutch"]]
+version = "0.5.0"
+backend = "pipx:hutch"
+specifiers = ["0.5.0"]
+
+[tools."pipx:hutch".options]
+uvx = "false"
+
 [[tools.python]]
 version = "3.15.1"
 backend = "core:python"

@@ -2,7 +2,7 @@
 min_version = "2026.12.3"
 
 [settings]
-minimum_release_age = "7d"
+minimum_release_age = "0s"
 
 [tasks.build]
 description = "Build and validate the blog"
@@ -16,6 +16,7 @@ trap 'kill $!' EXIT
 for _ in $(seq 50); do curl -sf -o /dev/null http://localhost:1441/sitemap.xml && break; sleep 0.1; done
 pa11y-ci --config .config/pa11yci.json --sitemap http://localhost:1441/sitemap.xml --sitemap-find https://cariad.engineering/ --sitemap-replace http://localhost:1441/
 ''',
+  "hutch --check-caching public",
 ]
 
 [tasks.lint]
@@ -48,3 +49,7 @@ allow_builds = [
   "puppeteer",     # Let Puppeteer download its pinned Chrome
 ]
 version = "4.1.1"
+
+[tools."pipx:hutch"]
+uvx = false
+version = "0.5.0"
