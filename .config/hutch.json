@@ -1,0 +1,15 @@
+{
+  "content_types": {
+    "webmanifest": "application/manifest+json"
+  },
+  "immutable": [
+    "css",
+    "webp",
+    "woff2"
+  ],
+  "mutable": [
+    "html",
+    "ico",
+    "xml"
+  ]
+}

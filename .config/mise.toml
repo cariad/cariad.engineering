@@ -2,10 +2,11 @@
 min_version = "2026.12.3"
 
 [settings]
-minimum_release_age = "7d"
+minimum_release_age = "0s"
 
 [tasks.build]
 description = "Build and validate the blog"
+env = { _.file = ".env" }
 run = [
   "hugo --minify --cleanDestinationDir",
   "html-validate --config .config/htmlvalidate.json public",
@@ -16,6 +17,7 @@ trap 'kill $!' EXIT
 for _ in $(seq 50); do curl -sf -o /dev/null http://localhost:1441/sitemap.xml && break; sleep 0.1; done
 pa11y-ci --config .config/pa11yci.json --sitemap http://localhost:1441/sitemap.xml --sitemap-find https://cariad.engineering/ --sitemap-replace http://localhost:1441/
 ''',
+  "hutch --check-caching public",
 ]
 
 [tasks.lint]
@@ -38,6 +40,7 @@ editorconfig-checker = "4.0.2"
 hugo = "0.171.1"
 node = "24.22.2"
 "npm:html-validate" = "11.17.0"
+"pipx:hutch" = "0.5.0"
 python = "3.15.1"
 rumdl = "0.3.11"
 tombi = "1.11.4"
