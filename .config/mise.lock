@@ -150,6 +150,24 @@ allow_builds = '["puppeteer"]'
 [tools."npm:pa11y-ci".provenance]
 repository = "github.com/pa11y/pa11y-ci"
 
+[[tools."npm:prettier"]]
+version = "3.10.2"
+aube = { path = "mise/locks/npm-prettier/3.10.2", digest = "sha256:209c0e8400414cc9892572f8300eacebc8f0fb37c406e8e664dc523dc6c240b4" }
+backend = "npm:prettier"
+specifiers = ["3.10.2"]
+
+[[tools."npm:prettier-plugin-go-template"]]
+version = "0.0.15"
+aube = { path = "mise/locks/npm-prettier-plugin-go-template/0.0.15", digest = "sha256:2d43b1b32083f29ac10d754573271b113de57fb8130465af2d3de989ed150f95" }
+backend = "npm:prettier-plugin-go-template"
+specifiers = ["0.0.15"]
+
+[[tools."npm:prettier-plugin-multiline-arrays"]]
+version = "4.1.11"
+aube = { path = "mise/locks/npm-prettier-plugin-multiline-arrays/4.1.11", digest = "sha256:d8815898797e38f702919c298392a0697d310d326ee0252797514069f855c2f0" }
+backend = "npm:prettier-plugin-multiline-arrays"
+specifiers = ["4.1.11"]
+
 [[tools."pipx:hutch"]]
 version = "0.5.0"
 backend = "pipx:hutch"
