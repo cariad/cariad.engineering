@@ -1,0 +1,4 @@
+:root {
+  --width-body: min(50rem, var(--width-max));
+  --width-max: calc(100vw - 2rem);
+}
