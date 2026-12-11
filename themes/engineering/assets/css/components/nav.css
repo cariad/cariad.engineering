@@ -1,0 +1,6 @@
+nav a {
+  display: inline-block;
+
+  min-height: 24px; /* WCAG 2.2 AA target size (2.5.8) */
+  min-width: 24px; /* WCAG 2.2 AA target size (2.5.8) */
+}

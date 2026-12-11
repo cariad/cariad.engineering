@@ -1,6 +1,7 @@
 ---
-title: Style guide
 date: 2026-12-11
+menus: footer
+title: Style guide
 ---
 
 Consistency is awesome, so this style guide is a record of spellings I often forget and decisions I want to remember.
