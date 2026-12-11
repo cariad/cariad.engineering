@@ -3,6 +3,9 @@ body {
 
   background-color: var(--color-background);
   color: var(--color-text);
+  display: flex;
+  flex-flow: column;
   font-family: "Mulish", sans-serif;
   margin-block: var(--spacing-4);
+  row-gap: var(--spacing-3);
 }
