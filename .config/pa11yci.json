@@ -2,6 +2,9 @@
   "defaults": {
     "includeNotices": true,
     "includeWarnings": true,
+    "rules": [
+      "target-size"
+    ],
     "runners": [
       "axe"
     ]

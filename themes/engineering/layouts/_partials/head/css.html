@@ -5,10 +5,15 @@
   }}
   {{- with . | css.Build $opts }}
     {{- if hugo.IsDevelopment }}
-      <link rel="stylesheet" href="{{ .RelPermalink }}">
+      <link href="{{ .RelPermalink }}" rel="stylesheet" />
     {{- else }}
       {{- with . | fingerprint }}
-        <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous">
+        <link
+          crossorigin="anonymous"
+          href="{{ .RelPermalink }}"
+          integrity="{{ .Data.Integrity }}"
+          rel="stylesheet"
+        />
       {{- end }}
     {{- end }}
   {{- end }}

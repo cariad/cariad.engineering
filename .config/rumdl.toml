@@ -1,0 +1,4 @@
+[global]
+disable = [
+  "MD013",   # No maximum line length.
+]

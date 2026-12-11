@@ -2,7 +2,7 @@
 min_version = "2026.12.3"
 
 [settings]
-minimum_release_age = "0s"
+minimum_release_age = "7d"
 
 [tasks.build]
 description = "Build and validate the blog"
@@ -23,6 +23,7 @@ pa11y-ci --config .config/pa11yci.json --sitemap http://localhost:1441/sitemap.x
 description = "Check for lint and formatting problems"
 run = [
   "editorconfig-checker",
+  "prettier --check .",
   "rumdl check .",
   "tombi lint --error-on-warnings .",
   "tombi format --check --diff .",
@@ -39,6 +40,9 @@ editorconfig-checker = "4.0.2"
 hugo = "0.171.1"
 node = "24.22.2"
 "npm:html-validate" = "11.17.0"
+"npm:prettier" = "3.10.2"
+"npm:prettier-plugin-go-template" = "0.0.15"
+"npm:prettier-plugin-multiline-arrays" = "4.1.11"
 python = "3.15.1"
 rumdl = "0.3.11"
 tombi = "1.11.4"
