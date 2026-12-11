@@ -1,0 +1,9 @@
+h1 {
+  font-size: var(--text-size-h1);
+  font-weight: 900;
+
+  line-height: 1.15;
+  margin-inline: auto;
+  overflow-wrap: break-word;
+  width: var(--width-body);
+}
