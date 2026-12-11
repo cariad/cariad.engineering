@@ -1,0 +1,8 @@
+body {
+  -webkit-font-smoothing: antialiased;
+
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: "Mulish", sans-serif;
+  margin-block: var(--spacing-4);
+}

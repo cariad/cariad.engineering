@@ -1,9 +1,13 @@
 {{ define "main" }}
+  <header>
+    <h1>{{ .Title }}</h1>
+  </header>
+
   {{ .Content }}
   {{ range site.RegularPages }}
-    <section>
+    <article>
       <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
       {{ .Summary }}
-    </section>
+    </article>
   {{ end }}
 {{ end }}

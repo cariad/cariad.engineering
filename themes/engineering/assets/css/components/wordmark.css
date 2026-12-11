@@ -1,0 +1,19 @@
+#wordmark {
+  border-inline-start: var(--accent-border-inline-start);
+
+  font-size: var(--text-size-wordmark);
+  font-weight: 900;
+
+  line-height: 1;
+  margin-inline: auto;
+
+  padding-block: var(--accent-padding-block);
+  padding-inline-start: var(--accent-padding-inline-start);
+
+  width: var(--width-body);
+}
+
+#wordmark a {
+  color: inherit;
+  text-decoration: none;
+}

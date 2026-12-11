@@ -1,6 +1,9 @@
+@import "components/reset.css";
 @import "fonts/mulish.css";
-
-body {
-  font-family: "Mulish", sans-serif;
-  margin: 0;
-}
+@import "components/body.css";
+@import "components/wordmark.css";
+@import "kits/accent.css";
+@import "kits/color.css";
+@import "kits/spacing.css";
+@import "kits/text-size.css";
+@import "kits/width.css";
