@@ -2,3 +2,11 @@ baseURL = "https://cariad.engineering/"
 locale = "en-GB"
 title = "cariad.engineering"
 theme = "engineering"
+
+[params.author]
+name = "Cariad Eccleston"
+
+[params.author.social]
+platform = "Bluesky"
+text = "@cariad.engineering"
+url = "https://bsky.app/profile/cariad.engineering"

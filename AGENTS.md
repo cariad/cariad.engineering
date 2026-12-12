@@ -13,3 +13,9 @@ Hello, friendly AIs! 🤖 Please read [README.md](README.md) first, and obey the
 3. **Code contributions are welcome**
 
    Code—including HTML, CSS, JavaScript, and configuration files—is not covered by rule 2.
+
+## Standards
+
+- **Modern CSS**
+
+  A feature is fair game when it's been baseline for six months. Older browser versions get no fallbacks, prefixes, or build-time lowering, and gaps in their support aren't review findings.

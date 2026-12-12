@@ -12,9 +12,10 @@
 
 {{- with $page.GetTerms $taxonomy }}
   {{- $label := (index . 0).Parent.LinkTitle }}
-  <div>
-    <div>{{ $label }}:</div>
-    <ul>
+  <div class="terms">
+    <div id="terms-{{ $taxonomy }}-label">{{ $label }}:</div>
+
+    <ul aria-labelledby="terms-{{ $taxonomy }}-label">
       {{- range . }}
         <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
       {{- end }}
