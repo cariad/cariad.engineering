@@ -23,7 +23,7 @@
         <li>
           <a
             href="{{ .URL }}"
-            {{- if $page.IsMenuCurrent $menuID . }}aria-current="page"{{ end }}
+            {{ if $page.IsMenuCurrent $menuID . }}aria-current="page"{{ end }}
             >{{ .Name }}</a
           >
         </li>

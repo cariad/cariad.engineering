@@ -1,9 +1,17 @@
-h1 {
-  font-size: var(--text-size-h1);
+h1,
+h2 {
   font-weight: 900;
-
   line-height: 1.15;
   margin-inline: auto;
   overflow-wrap: break-word;
+}
+
+h1 {
+  font-size: var(--text-size-h1);
+  width: var(--width-wide);
+}
+
+h2 {
+  font-size: var(--text-size-h2);
   width: var(--width-body);
 }
