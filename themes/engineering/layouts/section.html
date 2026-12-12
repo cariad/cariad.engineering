@@ -1,9 +1,6 @@
 {{ define "main" }}
   <article>
-    <header>
-      <h1>{{ .Title }}</h1>
-    </header>
-
+    {{ partial "article/header.html" . }}
     {{ .Content }}
     {{ range .Pages }}
       <article>
