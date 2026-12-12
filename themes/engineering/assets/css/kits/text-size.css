@@ -1,16 +1,14 @@
 :root {
-  --text-size-h1: 2.25rem;
+  --text-scale-heading: 1;
+  --text-size-h1: calc(2.5rem * var(--text-scale-heading));
+  --text-size-h2: calc(2rem * var(--text-scale-heading));
   --text-size-wordmark: 1.4rem;
 }
 
-@media (min-width: 30em) {
+/* 46rem = --width-body (44rem) + gutter (2rem) */
+@media (min-width: 46rem) {
   :root {
-    --text-size-h1: 3rem;
-  }
-}
-
-@media (min-width: 48em) {
-  :root {
-    --text-size-h1: 4rem;
+    /* Max 1.5: Safari's 300% zoom must reach 200% text (WCAG 1.4.4) */
+    --text-scale-heading: 1.5;
   }
 }
