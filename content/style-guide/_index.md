@@ -8,4 +8,4 @@ Consistency is awesome, so this style guide is a record of spellings I often for
 
 - It's "mise", not "Mise" — its [documentation](https://mise.jdx.dev/) doesn't capitalise its name.
 - It's "JavaScript", not "Javascript".
-- Embrace the Oxford comma — [*Serial comma*, wikipedia.org](https://en.wikipedia.org/wiki/Serial_comma).
+- Embrace the Oxford comma — [_Serial comma_, wikipedia.org](https://en.wikipedia.org/wiki/Serial_comma).
