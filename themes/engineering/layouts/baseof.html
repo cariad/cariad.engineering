@@ -10,11 +10,29 @@
     <header>
       {{ partial "header.html" . }}
     </header>
-    <main>
-      {{ block "main" . }}{{ end }}
-    </main>
+
+    {{ if .Params.date }}
+      <main>
+        <article class="page">
+          {{ template "page" . }}
+        </article>
+      </main>
+    {{ else }}
+      <main class="page">
+        {{ template "page" . }}
+      </main>
+    {{ end }}
+
+
     <footer>
       {{ partial "footer.html" . }}
     </footer>
   </body>
 </html>
+
+{{ define "page" }}
+  {{ partial "page-header.html" . }}
+  {{ .Content }}
+  {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
+  {{ block "entries" . }}{{ end }}
+{{ end }}

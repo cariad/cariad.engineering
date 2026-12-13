@@ -1,5 +1,9 @@
 :root {
-  --spacing-2: 0.6rem;
-  --spacing-paragraph: 1.6rem;
-  --spacing-4: 2rem;
+  --spacing-ratio: 1.618;
+
+  --spacing-1: calc(1rem * pow(var(--spacing-ratio), -2));
+  --spacing-2: calc(1rem * pow(var(--spacing-ratio), -1));
+  --spacing-3: 1rem;
+  --spacing-4: calc(1rem * pow(var(--spacing-ratio), 1));
+  --spacing-5: calc(1rem * pow(var(--spacing-ratio), 2));
 }

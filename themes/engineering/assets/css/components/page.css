@@ -1,0 +1,33 @@
+.page {
+  align-items: center;
+  display: flex;
+  flex-flow: column;
+  font-weight: 500;
+  row-gap: var(--spacing-4);
+
+  > header {
+    display: flex;
+    flex-flow: column;
+    row-gap: var(--spacing-2);
+    width: var(--width-wide);
+
+    > p {
+      font-size: var(--text-size-1);
+
+      time {
+        font-weight: 700;
+      }
+    }
+  }
+
+  > h2,
+  > p,
+  > ul {
+    width: var(--width-body);
+  }
+
+  > p,
+  > ul {
+    font-size: var(--text-size-2);
+  }
+}

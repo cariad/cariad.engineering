@@ -1,8 +1,16 @@
 :root {
+  --text-size-base: 1.1rem;
+  --text-size-ratio: 1.2;
+
+  --text-size-1: calc(var(--text-size-base) * pow(var(--text-size-ratio), -1));
+  --text-size-2: var(--text-size-base);
+  --text-size-3: calc(var(--text-size-base) * pow(var(--text-size-ratio), 1));
+  --text-size-4: calc(var(--text-size-base) * pow(var(--text-size-ratio), 2));
+  --text-size-5: calc(var(--text-size-base) * pow(var(--text-size-ratio), 3));
+  --text-size-6: calc(var(--text-size-base) * pow(var(--text-size-ratio), 4));
+  --text-size-7: calc(var(--text-size-base) * pow(var(--text-size-ratio), 5));
+
   --text-scale-heading: 1;
-  --text-size-h1: calc(2.5rem * var(--text-scale-heading));
-  --text-size-h2: calc(2rem * var(--text-scale-heading));
-  --text-size-wordmark: 1.4rem;
 }
 
 /* 46rem = --width-body (44rem) + gutter (2rem) */

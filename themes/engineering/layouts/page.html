@@ -1,7 +1,0 @@
-{{ define "main" }}
-  <article>
-    {{ partial "article/header.html" . }}
-    {{ partial "content.html" .Content }}
-    {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
-  </article>
-{{ end }}
