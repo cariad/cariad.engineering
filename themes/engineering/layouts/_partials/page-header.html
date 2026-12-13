@@ -1,0 +1,36 @@
+{{- /*
+  Renders the page header: the title, and a byline when the page is dated.
+
+  @context {page} . The current page.
+
+  @example: partial "page-header.html" .
+*/}}
+
+
+<header>
+  <h1>{{ .Title }}</h1>
+
+  {{- if .Params.date }}
+    {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
+    <p>
+      Published on
+      <time datetime="{{ $dateMachine }}">
+        {{ humanize .Date.Day }}
+        {{ .Date.Format "January, 2006" }}
+      </time>
+
+      {{- with site.Params.author }}
+        by
+        {{ .name }}
+        —
+        <a
+          aria-label="{{ .social.text }} on {{ .social.platform }}"
+          href="{{ .social.url }}"
+          rel="me"
+        >
+          {{ .social.text }}
+        </a>
+      {{- end }}
+    </p>
+  {{- end }}
+</header>

@@ -1,7 +1,7 @@
 .wordmark {
   border-inline-start: var(--accent-border-inline-start);
 
-  font-size: var(--text-size-wordmark);
+  font-size: var(--text-size-3);
   font-weight: 900;
 
   line-height: 1;

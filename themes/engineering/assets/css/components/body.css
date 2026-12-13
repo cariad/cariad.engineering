@@ -6,6 +6,6 @@ body {
   display: flex;
   flex-flow: column;
   font-family: "Mulish", sans-serif;
-  margin-block: var(--spacing-4);
-  row-gap: var(--spacing-paragraph);
+  margin-block: var(--spacing-5);
+  row-gap: var(--spacing-4);
 }
