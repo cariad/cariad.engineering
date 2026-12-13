@@ -1,5 +1,8 @@
 :root {
-  --width-body: min(44rem, var(--width-max));
+  /* Keep in sync with the @container breakpoint in text-size.css */
+  --width-body: min(40rem, var(--width-max));
   --width-wide: min(50rem, var(--width-max));
-  --width-max: calc(100vw - 2rem);
+
+  /* Keep in sync with the @container breakpoint in text-size.css */
+  --width-max: calc(100% - 2rem);
 }

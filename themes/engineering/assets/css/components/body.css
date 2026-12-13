@@ -1,8 +1,8 @@
 body {
   -webkit-font-smoothing: antialiased;
 
-  background-color: var(--color-background);
   color: var(--color-text);
+  container-type: inline-size;
   display: flex;
   flex-flow: column;
   font-family: "Mulish", sans-serif;

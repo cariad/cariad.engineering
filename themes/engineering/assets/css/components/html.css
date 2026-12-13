@@ -1,0 +1,4 @@
+html {
+  background-color: var(--color-background);
+  scrollbar-gutter: stable both-edges;
+}
