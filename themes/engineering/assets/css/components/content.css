@@ -1,0 +1,16 @@
+.content {
+  display: flex;
+  flex-flow: column;
+  row-gap: var(--spacing-paragraph);
+}
+
+@scope (.content) {
+  > p,
+  > ul {
+    font-size: 1.1rem;
+    font-weight: 500;
+
+    margin-inline: auto;
+    width: var(--width-body);
+  }
+}

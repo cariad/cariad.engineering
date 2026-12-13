@@ -1,0 +1,11 @@
+{{- /*
+  Wraps rendered Markdown so that content styles can be scoped to it.
+
+  @context {template.HTML} . The rendered Markdown.
+
+  @example: partial "content.html" .Content
+*/}}
+
+{{- with . }}
+  <div class="content">{{ . }}</div>
+{{- end }}

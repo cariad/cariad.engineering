@@ -3,7 +3,8 @@
     <h1>{{ .Title }}</h1>
   </header>
 
-  {{ .Content }}
+  {{ partial "content.html" .Content }}
+
   {{ range .Pages }}
     <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
   {{ end }}
