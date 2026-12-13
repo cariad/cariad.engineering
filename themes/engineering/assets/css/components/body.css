@@ -7,5 +7,5 @@ body {
   flex-flow: column;
   font-family: "Mulish", sans-serif;
   margin-block: var(--spacing-4);
-  row-gap: var(--spacing-3);
+  row-gap: var(--spacing-paragraph);
 }
