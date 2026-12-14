@@ -1,0 +1,13 @@
+code {
+  background-color: var(--color-code-background);
+  border-radius: var(--corner-radius);
+
+  font-family: "Fira Code", monospace;
+  font-size: var(--text-size-code);
+  font-weight: 500;
+
+  overflow-wrap: break-word;
+
+  padding-block: 0.25rem;
+  padding-inline: 0.5rem;
+}

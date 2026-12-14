@@ -2,6 +2,8 @@
   --text-size-base: 1.1rem;
   --text-size-ratio: 1.2;
 
+  --text-size-code: 0.825em;
+
   --text-size-1: calc(var(--text-size-base) * pow(var(--text-size-ratio), -1));
   --text-size-2: var(--text-size-base);
   --text-size-3: calc(var(--text-size-base) * pow(var(--text-size-ratio), 1));
