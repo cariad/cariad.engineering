@@ -1,6 +1,8 @@
 @import "components/reset.css";
+@import "fonts/fira-code.css";
 @import "fonts/mulish.css";
 @import "components/body.css";
+@import "components/code.css";
 @import "components/headings.css";
 @import "components/html.css";
 @import "components/links.css";
@@ -8,6 +10,7 @@
 @import "components/wordmark.css";
 @import "kits/accent.css";
 @import "kits/color.css";
+@import "kits/corners.css";
 @import "kits/spacing.css";
 @import "kits/text-size.css";
 @import "kits/width.css";

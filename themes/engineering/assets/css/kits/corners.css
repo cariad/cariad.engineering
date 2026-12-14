@@ -1,0 +1,13 @@
+:root {
+  --corner-radius: 0;
+}
+
+@supports (corner-shape: squircle) {
+  * {
+    corner-shape: squircle;
+  }
+
+  :root {
+    --corner-radius: 1rem;
+  }
+}
